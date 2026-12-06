@@ -1,0 +1,2 @@
+# vagrant
+Work with VAGRANT
